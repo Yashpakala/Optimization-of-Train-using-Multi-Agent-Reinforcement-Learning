@@ -1,0 +1,110 @@
+[
+	{
+		"station_id": 1,
+		"name": "Prabhadevi",
+		"station_group": "Prabhadevi",
+		"coordinate": [19.0074717, 72.8358965]
+	},
+	{
+		"station_id": 101,
+		"name": "Prabhadevi Track 1",
+		"station_group": "Prabhadevi",
+		"coordinate": [19.0073669, 72.8357556]
+	},
+	{
+		"station_id": 102 ,
+		"name": "Prabhadevi Track 2",
+		"station_group": "Prabhadevi",
+		"coordinate": [19.0072999, 72.8358523]
+	},
+	{
+		"station_id": 2,
+		"name": "Dadar",
+		"station_group": "Dadar",
+		"coordinate": [19.0189017, 72.8429524]
+	},
+	{
+		"station_id": 201,
+		"name": "Dadar Track 1",
+		"station_group": "Dadar",
+		"coordinate": [19.0190355, 72.8428066]
+	},
+	{
+		"station_id": 202,
+		"name": "Dadar Track 2",
+		"station_group": "Dadar",
+		"coordinate": [19.0189777, 72.8428185]
+	},
+	{
+		"station_id": 203,
+		"name": "Dadar Track 3",
+		"station_group": "Dadar",
+		"coordinate": [19.0189017, 72.8429524]
+	},
+	{
+		"station_id": 204,
+		"name": "Dadar Track 4",
+		"station_group": "Dadar",
+		"coordinate": [19.0188808, 72.8429768]
+	},
+	{
+		"station_id": 3,
+		"name": "Matunga Road",
+		"station_group": "Matunga Road",
+		"coordinate": [19.0278149, 72.8466813]
+	},
+	{
+		"station_id": 301,
+		"name": "Matunga Road Track 1",
+		"station_group": "Matunga Road",
+		"coordinate": [19.0281578, 72.8467302]
+	},
+	{
+		"station_id": 302,
+		"name": "Matunga Road Track 2",
+		"station_group": "Matunga Road",
+		"coordinate": [19.0281035, 72.8468876]
+	},
+	{
+		"station_id": 4,
+		"name": "Mahim Junction",
+		"station_group": "Mahim Junction",
+		"coordinate": [19.0407051, 72.8466970]
+	},
+	{
+		"station_id": 401,
+		"name": "Mahim Junction Track 1",
+		"station_group": "Mahim Junction",
+		"coordinate": [19.0407051, 72.8466970]
+	},
+	{
+		"station_id": 402,
+		"name": "Mahim Junction Track 2",
+		"station_group": "Mahim Junction",
+		"coordinate": [19.0407191, 72.8467367]
+	},
+	{
+		"station_id": 403,
+		"name": "Mahim Junction Track 3",
+		"station_group": "Mahim Junction",
+		"coordinate": [19.0407577, 72.8468504]
+	},
+	{
+		"station_id": 404,
+		"name": "Mahim Junction Track 4",
+		"station_group": "Mahim Junction",
+		"coordinate": [19.0407680, 72.8468852]
+	},
+	{
+		"station_id": 405,
+		"name": "Mahim Junction Track 5",
+		"station_group": "Mahim Junction",
+		"coordinate": [19.0408624, 72.8470904]
+	},
+	{
+		"station_id": 406,
+		"name": "Mahim Junction Track 6",
+		"station_group": "Mahim Junction",
+		"coordinate": [19.0409046, 72.8472050]
+	}
+]

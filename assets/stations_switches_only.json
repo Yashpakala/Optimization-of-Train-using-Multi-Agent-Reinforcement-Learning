@@ -1,0 +1,3243 @@
+[
+  {
+	"type": "node",
+	"id": 459156591,
+	"lat": 18.9775587,
+	"lon": 72.821057,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 527987843,
+	"lat": 18.9434516,
+	"lon": 72.8252395,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 527987845,
+	"lat": 18.9429187,
+	"lon": 72.8255185,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 527987854,
+	"lat": 18.9372388,
+	"lon": 72.8269917,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 528023084,
+	"lat": 18.9750467,
+	"lon": 72.8202418,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 528095843,
+	"lat": 18.9445962,
+	"lon": 72.8244172,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 528097563,
+	"lat": 18.9434776,
+	"lon": 72.8252962,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 528103058,
+	"lat": 18.9382284,
+	"lon": 72.8268258,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 528103094,
+	"lat": 18.9382406,
+	"lon": 72.827037,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 528103157,
+	"lat": 18.9382298,
+	"lon": 72.8269966,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 528105428,
+	"lat": 18.9372275,
+	"lon": 72.8269321,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 564933435,
+	"lat": 19.0574722,
+	"lon": 72.8398552,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 582559119,
+	"lat": 19.0659553,
+	"lon": 72.8409784,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 582559130,
+	"lat": 19.0661234,
+	"lon": 72.8409952,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 619252287,
+	"lat": 19.0529786,
+	"lon": 72.8411449,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 619252316,
+	"lat": 19.0676153,
+	"lon": 72.8396613,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 619252344,
+	"lat": 19.0770789,
+	"lon": 72.8413225,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 619258978,
+	"lat": 19.0176742,
+	"lon": 72.8600323,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620013517,
+	"lat": 19.0733465,
+	"lon": 72.8949278,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620013910,
+	"lat": 19.0706767,
+	"lon": 72.8868025,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620523373,
+	"lat": 18.966811,
+	"lon": 72.8176554,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620529943,
+	"lat": 18.9756799,
+	"lon": 72.8202822,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620529948,
+	"lat": 18.972499,
+	"lon": 72.8191298,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620529960,
+	"lat": 18.973756,
+	"lon": 72.8195178,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620529961,
+	"lat": 18.9731909,
+	"lon": 72.8192982,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620534706,
+	"lat": 18.9782855,
+	"lon": 72.821376,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620539588,
+	"lat": 18.9761098,
+	"lon": 72.820466,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620688582,
+	"lat": 18.9750198,
+	"lon": 72.8202857,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620688585,
+	"lat": 18.9754676,
+	"lon": 72.8204292,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620688588,
+	"lat": 18.9761807,
+	"lon": 72.8206516,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620688593,
+	"lat": 18.977155,
+	"lon": 72.820877,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620688662,
+	"lat": 18.9754803,
+	"lon": 72.8203835,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 620754831,
+	"lat": 18.9769353,
+	"lon": 72.8207428,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 621278428,
+	"lat": 19.0856074,
+	"lon": 72.8420631,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 621911836,
+	"lat": 18.9892069,
+	"lon": 72.8275563,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 621911843,
+	"lat": 18.9896184,
+	"lon": 72.8276827,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 621911855,
+	"lat": 18.9815947,
+	"lon": 72.8238292,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 631525257,
+	"lat": 19.0188354,
+	"lon": 72.8437047,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 700725827,
+	"lat": 18.965381,
+	"lon": 72.8377522,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1232644030,
+	"lat": 19.079422,
+	"lon": 72.8979419,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1232644036,
+	"lat": 19.0728101,
+	"lon": 72.894808,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1232644049,
+	"lat": 19.0672332,
+	"lon": 72.8813504,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1232644743,
+	"lat": 19.068211,
+	"lon": 72.8826507,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1232644922,
+	"lat": 19.0774865,
+	"lon": 72.8947395,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1233481318,
+	"lat": 19.0520221,
+	"lon": 72.8418694,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "single_slip"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1233481392,
+	"lat": 19.0529877,
+	"lon": 72.8411975,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1233481394,
+	"lat": 19.0560344,
+	"lon": 72.8404663,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1233481401,
+	"lat": 19.0528264,
+	"lon": 72.8416233,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1234805944,
+	"lat": 18.9449886,
+	"lon": 72.8358606,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1234815589,
+	"lat": 18.9484629,
+	"lon": 72.8383853,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1234815614,
+	"lat": 18.9449412,
+	"lon": 72.8371005,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1234815620,
+	"lat": 18.9482275,
+	"lon": 72.8384041,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1234815629,
+	"lat": 18.9493022,
+	"lon": 72.8384341,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1234815644,
+	"lat": 18.9474334,
+	"lon": 72.8380148,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1234815656,
+	"lat": 18.9483284,
+	"lon": 72.8383304,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1234823926,
+	"lat": 18.9430693,
+	"lon": 72.8350801,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1236410110,
+	"lat": 18.9439307,
+	"lon": 72.8250168,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1236410113,
+	"lat": 18.9478676,
+	"lon": 72.8223404,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1236410195,
+	"lat": 18.9416751,
+	"lon": 72.8260556,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1236410236,
+	"lat": 18.9478201,
+	"lon": 72.8222685,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1236410238,
+	"lat": 18.9439085,
+	"lon": 72.8249651,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1365560253,
+	"lat": 19.0447193,
+	"lon": 72.8450908,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1365570243,
+	"lat": 19.0226039,
+	"lon": 72.8448728,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1365570264,
+	"lat": 19.0272972,
+	"lon": 72.8467698,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1366054330,
+	"lat": 19.0793657,
+	"lon": 72.8973694,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1367093140,
+	"lat": 19.0638446,
+	"lon": 72.8772895,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1367093142,
+	"lat": 19.063866,
+	"lon": 72.8771401,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1367093312,
+	"lat": 19.0665096,
+	"lon": 72.8806258,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1367093321,
+	"lat": 19.0666956,
+	"lon": 72.8817437,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1367093338,
+	"lat": 19.0668396,
+	"lon": 72.8810516,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1392005739,
+	"lat": 19.0676634,
+	"lon": 72.8409248,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1392005813,
+	"lat": 19.0764554,
+	"lon": 72.841257,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1392005835,
+	"lat": 19.0796689,
+	"lon": 72.8413408,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1392005915,
+	"lat": 19.0855534,
+	"lon": 72.8421134,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1392005917,
+	"lat": 19.0861751,
+	"lon": 72.8422478,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1392005920,
+	"lat": 19.085223,
+	"lon": 72.8420391,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1392005923,
+	"lat": 19.0852133,
+	"lon": 72.8419475,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1392429374,
+	"lat": 19.1103592,
+	"lon": 72.8453567,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1392429428,
+	"lat": 19.1158611,
+	"lon": 72.8461457,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1392465286,
+	"lat": 19.0755649,
+	"lon": 72.8924899,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1643352051,
+	"lat": 19.1733252,
+	"lon": 72.9578174,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri World Imagery (2024-09-08)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1646750829,
+	"lat": 19.120143,
+	"lon": 72.8471282,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1646750839,
+	"lat": 19.1213202,
+	"lon": 72.8471558,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1646750840,
+	"lat": 19.1213353,
+	"lon": 72.8470718,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1646750842,
+	"lat": 19.1213762,
+	"lon": 72.8468684,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1646762533,
+	"lat": 19.1146072,
+	"lon": 72.8458641,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1646774085,
+	"lat": 19.1161005,
+	"lon": 72.8463694,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1646774101,
+	"lat": 19.1177136,
+	"lon": 72.846575,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1646791682,
+	"lat": 19.1222846,
+	"lon": 72.8471239,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1646791683,
+	"lat": 19.122534,
+	"lon": 72.84715,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1647132762,
+	"lat": 19.181858,
+	"lon": 72.966617,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri World Imagery (2024-09-08)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1647132864,
+	"lat": 19.1837572,
+	"lon": 72.9696544,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri World Imagery (2024-08-26)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1647133332,
+	"lat": 19.1855259,
+	"lon": 72.9733529,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1647133350,
+	"lat": 19.1856785,
+	"lon": 72.9739262,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1647133372,
+	"lat": 19.1444611,
+	"lon": 72.9390736,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1647133397,
+	"lat": 19.1859118,
+	"lon": 72.9748663,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1704906263,
+	"lat": 18.9442806,
+	"lon": 72.8247167,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 1721522856,
+	"lat": 19.0680367,
+	"lon": 72.839867,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2068180120,
+	"lat": 19.0789417,
+	"lon": 72.8413566,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2068180124,
+	"lat": 19.0794083,
+	"lon": 72.8414517,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2068180126,
+	"lat": 19.0800792,
+	"lon": 72.8414628,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2068180131,
+	"lat": 19.0858046,
+	"lon": 72.8421432,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2068180134,
+	"lat": 19.0862323,
+	"lon": 72.8421475,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2068180136,
+	"lat": 19.0866362,
+	"lon": 72.8422567,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2068180138,
+	"lat": 19.0873196,
+	"lon": 72.8424483,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2068180140,
+	"lat": 19.0873199,
+	"lon": 72.8423963,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2068180142,
+	"lat": 19.0876152,
+	"lon": 72.8425346,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2068180144,
+	"lat": 19.0876195,
+	"lon": 72.8424921,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2163597910,
+	"lat": 19.0184436,
+	"lon": 72.8434161,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2175658419,
+	"lat": 18.9438331,
+	"lon": 72.8365972,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2175658425,
+	"lat": 18.9444497,
+	"lon": 72.8369343,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2175658438,
+	"lat": 18.9448653,
+	"lon": 72.8371174,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2175658449,
+	"lat": 18.945275,
+	"lon": 72.8372603,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2175658450,
+	"lat": 18.9456347,
+	"lon": 72.8373194,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2175944436,
+	"lat": 18.9443278,
+	"lon": 72.8350386,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2175944492,
+	"lat": 18.9454236,
+	"lon": 72.8357292,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2294341492,
+	"lat": 19.0199788,
+	"lon": 72.8450565,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2443987315,
+	"lat": 19.0079722,
+	"lon": 72.8361055,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2443990567,
+	"lat": 18.9969732,
+	"lon": 72.8307188,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2443997939,
+	"lat": 19.0064902,
+	"lon": 72.8357738,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 2629418474,
+	"lat": 19.0579281,
+	"lon": 72.8397981,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3345962748,
+	"lat": 19.2412293,
+	"lon": 72.8588887,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3346650611,
+	"lat": 19.1672564,
+	"lon": 72.8494414,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3346651093,
+	"lat": 19.2262369,
+	"lon": 72.8561264,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3346664944,
+	"lat": 19.2260856,
+	"lon": 72.8563136,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3346664949,
+	"lat": 19.2241012,
+	"lon": 72.855825,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3347009302,
+	"lat": 19.2330396,
+	"lon": 72.8576102,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3347009322,
+	"lat": 19.23305,
+	"lon": 72.8575567,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3347009385,
+	"lat": 19.2324484,
+	"lon": 72.8574997,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3347009387,
+	"lat": 19.223558,
+	"lon": 72.8558678,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3347017243,
+	"lat": 19.2330509,
+	"lon": 72.8575013,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3347850220,
+	"lat": 19.1119877,
+	"lon": 72.8459874,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3501418229,
+	"lat": 18.9438703,
+	"lon": 72.8351681,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3501418240,
+	"lat": 18.945104,
+	"lon": 72.8357446,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3501418241,
+	"lat": 18.9454309,
+	"lon": 72.8359366,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3501419226,
+	"lat": 18.9647033,
+	"lon": 72.8382534,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3501419282,
+	"lat": 18.9716106,
+	"lon": 72.8330168,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3501419679,
+	"lat": 19.0055533,
+	"lon": 72.8353747,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3501419681,
+	"lat": 19.0070012,
+	"lon": 72.836205,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3862286812,
+	"lat": 19.0729685,
+	"lon": 72.8947237,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3862286823,
+	"lat": 19.0732331,
+	"lon": 72.8949611,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3862286958,
+	"lat": 19.0798025,
+	"lon": 72.8980579,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3862286960,
+	"lat": 19.0800782,
+	"lon": 72.8984245,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3862286963,
+	"lat": 19.0801273,
+	"lon": 72.8983852,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 3862286965,
+	"lat": 19.080522,
+	"lon": 72.8990253,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4006871081,
+	"lat": 19.1556938,
+	"lon": 72.9476333,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010213449,
+	"lat": 19.13931,
+	"lon": 72.9354711,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010213480,
+	"lat": 19.1445136,
+	"lon": 72.9391184,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010213484,
+	"lat": 19.1452234,
+	"lon": 72.9397548,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010213490,
+	"lat": 19.146584,
+	"lon": 72.9411196,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010646798,
+	"lat": 19.0248699,
+	"lon": 72.8609082,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010646812,
+	"lat": 19.0269203,
+	"lon": 72.8606281,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010668007,
+	"lat": 18.944198,
+	"lon": 72.8367661,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010668015,
+	"lat": 18.9452722,
+	"lon": 72.8372113,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010668016,
+	"lat": 18.9456229,
+	"lon": 72.8373706,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010668031,
+	"lat": 18.947647,
+	"lon": 72.8380896,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010668036,
+	"lat": 18.9480489,
+	"lon": 72.8382508,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010668038,
+	"lat": 18.9482106,
+	"lon": 72.8382184,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010668042,
+	"lat": 18.948699,
+	"lon": 72.8383802,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010668053,
+	"lat": 18.9496794,
+	"lon": 72.838427,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010929090,
+	"lat": 18.94574,
+	"lon": 72.8361875,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4010929095,
+	"lat": 18.9463025,
+	"lon": 72.8366136,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4011069351,
+	"lat": 19.064046,
+	"lon": 72.8774011,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4011069356,
+	"lat": 19.0644689,
+	"lon": 72.8780613,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4265156700,
+	"lat": 19.0665319,
+	"lon": 72.8410466,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4266304858,
+	"lat": 18.9419011,
+	"lon": 72.8259095,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4294541639,
+	"lat": 18.9852274,
+	"lon": 72.8256426,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4306945167,
+	"lat": 19.1379277,
+	"lon": 72.9343503,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri World Imagery (2024-09-08)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4328028215,
+	"lat": 19.0542324,
+	"lon": 72.8406129,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4345706430,
+	"lat": 19.0565881,
+	"lon": 72.8399613,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4345706431,
+	"lat": 19.0566207,
+	"lon": 72.8401408,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4345706598,
+	"lat": 19.0617655,
+	"lon": 72.8390001,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 4345706665,
+	"lat": 19.0664751,
+	"lon": 72.8397616,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 5701443587,
+	"lat": 19.1753451,
+	"lon": 72.9599756,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri World Imagery (2024-09-08)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 5732044365,
+	"lat": 18.9447524,
+	"lon": 72.8352532,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 5732044366,
+	"lat": 18.9430481,
+	"lon": 72.8348233,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 5922592484,
+	"lat": 19.0803265,
+	"lon": 72.8989137,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 5922592588,
+	"lat": 19.0800118,
+	"lon": 72.8985438,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6057264193,
+	"lat": 19.0201374,
+	"lon": 72.8610021,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6057264194,
+	"lat": 19.020351,
+	"lon": 72.8610465,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6057264195,
+	"lat": 19.020877,
+	"lon": 72.8610718,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6170900242,
+	"lat": 18.9683543,
+	"lon": 72.8346317,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6170903084,
+	"lat": 19.0145458,
+	"lon": 72.8574869,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6170903185,
+	"lat": 19.0148991,
+	"lon": 72.857822,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6172401135,
+	"lat": 19.0389469,
+	"lon": 72.8477401,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6172401136,
+	"lat": 19.0384429,
+	"lon": 72.8478667,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6172401139,
+	"lat": 19.0428798,
+	"lon": 72.8459901,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6172401218,
+	"lat": 19.0700157,
+	"lon": 72.8407229,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6173313585,
+	"lat": 19.0671935,
+	"lon": 72.8409243,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6173313600,
+	"lat": 19.0676053,
+	"lon": 72.8408673,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6173313611,
+	"lat": 19.066947,
+	"lon": 72.8410256,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6173313617,
+	"lat": 19.0681204,
+	"lon": 72.8408289,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6173313812,
+	"lat": 19.0665804,
+	"lon": 72.8410431,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6173313828,
+	"lat": 19.1149893,
+	"lon": 72.8462632,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6173313839,
+	"lat": 19.1131701,
+	"lon": 72.8456324,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6173313854,
+	"lat": 19.1161152,
+	"lon": 72.8461815,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6173313856,
+	"lat": 19.1174711,
+	"lon": 72.8463547,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6175360970,
+	"lat": 19.0166965,
+	"lon": 72.8415361,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6175360976,
+	"lat": 19.0256403,
+	"lon": 72.8490663,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6175360979,
+	"lat": 19.0263678,
+	"lon": 72.8495184,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6175360981,
+	"lat": 19.0249706,
+	"lon": 72.8484536,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6661895524,
+	"lat": 18.9740082,
+	"lon": 72.8200882,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 6661895526,
+	"lat": 18.9751642,
+	"lon": 72.8203762,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510457384,
+	"lat": 19.0515699,
+	"lon": 72.8420164,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "single_slip"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510472285,
+	"lat": 19.0527394,
+	"lon": 72.8415476,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510472288,
+	"lat": 19.0469021,
+	"lon": 72.8441821,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510472289,
+	"lat": 19.0463834,
+	"lon": 72.844356,
+	"tags": {
+	  "fixme": "maybe single double slip switch?",
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510472290,
+	"lat": 19.0436986,
+	"lon": 72.8456032,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510472291,
+	"lat": 19.0441149,
+	"lon": 72.8453616,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510472292,
+	"lat": 19.0447197,
+	"lon": 72.8451495,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510472293,
+	"lat": 19.0451337,
+	"lon": 72.8449159,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510862073,
+	"lat": 19.1099758,
+	"lon": 72.8452472,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510862074,
+	"lat": 19.1100942,
+	"lon": 72.8453735,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7510862075,
+	"lat": 19.1105675,
+	"lon": 72.8453834,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7511298714,
+	"lat": 19.1164316,
+	"lon": 72.8464085,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7511298717,
+	"lat": 19.11562,
+	"lon": 72.8463107,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7511372902,
+	"lat": 18.9856161,
+	"lon": 72.8258537,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7511372907,
+	"lat": 18.9387842,
+	"lon": 72.8269518,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7511372908,
+	"lat": 18.9387793,
+	"lon": 72.8269081,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7511372910,
+	"lat": 18.9376268,
+	"lon": 72.8270519,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7511372913,
+	"lat": 18.9423111,
+	"lon": 72.8257429,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7511372916,
+	"lat": 18.9416987,
+	"lon": 72.8261054,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7511372917,
+	"lat": 18.9377644,
+	"lon": 72.8269342,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7551759469,
+	"lat": 18.9767423,
+	"lon": 72.8207773,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7551759479,
+	"lat": 18.9755542,
+	"lon": 72.8203353,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7551759481,
+	"lat": 18.9751878,
+	"lon": 72.8200973,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7551759482,
+	"lat": 18.9748776,
+	"lon": 72.8199349,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7551759483,
+	"lat": 18.9748561,
+	"lon": 72.8199765,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7551775587,
+	"lat": 18.974276,
+	"lon": 72.8197633,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7551775589,
+	"lat": 18.9731622,
+	"lon": 72.8194839,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7551808811,
+	"lat": 18.9848535,
+	"lon": 72.8254791,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7551808816,
+	"lat": 18.9796452,
+	"lon": 72.8222376,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7551808822,
+	"lat": 18.9800973,
+	"lon": 72.8225203,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552145566,
+	"lat": 19.1716335,
+	"lon": 72.8490174,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552157207,
+	"lat": 19.1575445,
+	"lon": 72.8498999,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552157213,
+	"lat": 19.1569211,
+	"lon": 72.8498858,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552338817,
+	"lat": 19.2310107,
+	"lon": 72.8570607,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552338823,
+	"lat": 19.2247197,
+	"lon": 72.8558365,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552338829,
+	"lat": 19.2229709,
+	"lon": 72.8556955,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344485,
+	"lat": 19.201441,
+	"lon": 72.8515026,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344487,
+	"lat": 19.2010014,
+	"lon": 72.8514199,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344488,
+	"lat": 19.2005349,
+	"lon": 72.851287,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344521,
+	"lat": 19.2210933,
+	"lon": 72.8550444,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344522,
+	"lat": 19.2216033,
+	"lon": 72.855202,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344524,
+	"lat": 19.2195181,
+	"lon": 72.8548035,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344536,
+	"lat": 19.2242413,
+	"lon": 72.8556861,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344537,
+	"lat": 19.22722,
+	"lon": 72.8564511,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344538,
+	"lat": 19.225429,
+	"lon": 72.855928,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344539,
+	"lat": 19.2258835,
+	"lon": 72.8560576,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344540,
+	"lat": 19.2252263,
+	"lon": 72.8559342,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344547,
+	"lat": 19.2134515,
+	"lon": 72.8536647,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344549,
+	"lat": 19.2201863,
+	"lon": 72.854872,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344563,
+	"lat": 19.1236519,
+	"lon": 72.8471728,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344569,
+	"lat": 19.1668794,
+	"lon": 72.849592,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344570,
+	"lat": 19.1595914,
+	"lon": 72.8498456,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344573,
+	"lat": 19.1579943,
+	"lon": 72.8499977,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344588,
+	"lat": 19.1602198,
+	"lon": 72.8495324,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552344589,
+	"lat": 19.1609886,
+	"lon": 72.8495269,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433936,
+	"lat": 19.2209957,
+	"lon": 72.85534,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433937,
+	"lat": 19.2204661,
+	"lon": 72.8551859,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433938,
+	"lat": 19.2203685,
+	"lon": 72.8552861,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433952,
+	"lat": 19.226869,
+	"lon": 72.8563895,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433953,
+	"lat": 19.2370588,
+	"lon": 72.8582956,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433954,
+	"lat": 19.236273,
+	"lon": 72.8580333,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433955,
+	"lat": 19.2359078,
+	"lon": 72.8579656,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433956,
+	"lat": 19.2352725,
+	"lon": 72.8579332,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433957,
+	"lat": 19.2333876,
+	"lon": 72.8574649,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433958,
+	"lat": 19.2339065,
+	"lon": 72.8576151,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433959,
+	"lat": 19.2342967,
+	"lon": 72.8576669,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433960,
+	"lat": 19.2348966,
+	"lon": 72.8577183,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433961,
+	"lat": 19.2349371,
+	"lon": 72.8578745,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552433962,
+	"lat": 19.2342696,
+	"lon": 72.8578014,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552502387,
+	"lat": 19.2324597,
+	"lon": 72.8574491,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552502389,
+	"lat": 19.2236932,
+	"lon": 72.8558941,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552502390,
+	"lat": 19.2315971,
+	"lon": 72.8571064,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552603198,
+	"lat": 19.078514,
+	"lon": 72.8413009,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552603199,
+	"lat": 19.0773342,
+	"lon": 72.8413275,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552603200,
+	"lat": 19.0786665,
+	"lon": 72.8413657,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552603201,
+	"lat": 19.0707106,
+	"lon": 72.8407617,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7552603202,
+	"lat": 19.0702745,
+	"lon": 72.8407198,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7554999646,
+	"lat": 19.0248901,
+	"lon": 72.8484936,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7554999703,
+	"lat": 19.0247097,
+	"lon": 72.8484153,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7572297217,
+	"lat": 19.1208221,
+	"lon": 72.8471595,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7572297218,
+	"lat": 19.120816,
+	"lon": 72.8470533,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7857824452,
+	"lat": 18.9453143,
+	"lon": 72.8356961,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7857824453,
+	"lat": 18.9458935,
+	"lon": 72.8362614,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 7857824454,
+	"lat": 18.9466565,
+	"lon": 72.8369183,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9133367133,
+	"lat": 18.9444191,
+	"lon": 72.8246941,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9133367134,
+	"lat": 18.9446636,
+	"lon": 72.8245847,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9133367135,
+	"lat": 18.9428463,
+	"lon": 72.8256182,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9133367136,
+	"lat": 18.9425183,
+	"lon": 72.8258089,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9133367178,
+	"lat": 18.9366894,
+	"lon": 72.8270229,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9133367179,
+	"lat": 18.9367095,
+	"lon": 72.8269353,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9133367196,
+	"lat": 18.9480289,
+	"lon": 72.8220425,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9133541087,
+	"lat": 18.9480758,
+	"lon": 72.8221137,
+	"tags": {
+	  "railway": "switch",
+	  "source": "MaxarPremium"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9136138783,
+	"lat": 18.9911092,
+	"lon": 72.8281913,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9136138784,
+	"lat": 18.9907957,
+	"lon": 72.8281057,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9136138785,
+	"lat": 18.9907827,
+	"lon": 72.8280999,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9136138786,
+	"lat": 18.9904737,
+	"lon": 72.828008,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9136138787,
+	"lat": 18.9904427,
+	"lon": 72.8279953,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9136138788,
+	"lat": 18.9901079,
+	"lon": 72.8279013,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9136305167,
+	"lat": 18.9723196,
+	"lon": 72.819081,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9136305168,
+	"lat": 18.9719995,
+	"lon": 72.8190616,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9139528823,
+	"lat": 19.0070549,
+	"lon": 72.8361217,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9139528824,
+	"lat": 19.0069823,
+	"lon": 72.8360083,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9140107009,
+	"lat": 19.0065105,
+	"lon": 72.8358515,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9140435359,
+	"lat": 19.0120161,
+	"lon": 72.839163,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9140461068,
+	"lat": 19.0197565,
+	"lon": 72.8446072,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9140461083,
+	"lat": 19.0121732,
+	"lon": 72.839404,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9140461084,
+	"lat": 19.0117893,
+	"lon": 72.8390964,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9140461085,
+	"lat": 19.0114012,
+	"lon": 72.8388418,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9140646087,
+	"lat": 18.9943603,
+	"lon": 72.8330363,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9140646089,
+	"lat": 19.0058883,
+	"lon": 72.8355041,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9140680820,
+	"lat": 19.0078209,
+	"lon": 72.8363558,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9146898170,
+	"lat": 19.021957,
+	"lon": 72.8446416,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9146898171,
+	"lat": 19.0224078,
+	"lon": 72.8447919,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9146898172,
+	"lat": 19.0229629,
+	"lon": 72.8449596,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251681,
+	"lat": 19.0439928,
+	"lon": 72.8453103,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251682,
+	"lat": 19.0446823,
+	"lon": 72.8448978,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251683,
+	"lat": 19.0443335,
+	"lon": 72.8451083,
+	"tags": {
+	  "fixme": "maybe simple railway_crossing (or 2 separate switches?)",
+	  "railway": "switch",
+	  "railway:switch": "double_slip",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251684,
+	"lat": 19.0440987,
+	"lon": 72.8453208,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251685,
+	"lat": 19.0444776,
+	"lon": 72.8450961,
+	"tags": {
+	  "fixme": "maybe simple railway_crossing (or 2 separate switches?)",
+	  "railway": "switch",
+	  "railway:switch": "double_slip",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251686,
+	"lat": 19.0448187,
+	"lon": 72.8448897,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251703,
+	"lat": 19.0454107,
+	"lon": 72.8446782,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251704,
+	"lat": 19.0451503,
+	"lon": 72.8449084,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251705,
+	"lat": 19.045487,
+	"lon": 72.8447002,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251706,
+	"lat": 19.0459606,
+	"lon": 72.8444318,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251707,
+	"lat": 19.0459516,
+	"lon": 72.8444925,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251708,
+	"lat": 19.0463612,
+	"lon": 72.8443659,
+	"tags": {
+	  "fixme": "maybe single double slip switch?",
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153251711,
+	"lat": 19.046779,
+	"lon": 72.8441791,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153374869,
+	"lat": 19.0287713,
+	"lon": 72.8472389,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153374870,
+	"lat": 19.0294234,
+	"lon": 72.8473935,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153374872,
+	"lat": 19.029446,
+	"lon": 72.8474003,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9153374873,
+	"lat": 19.030078,
+	"lon": 72.8475346,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri Word imagery"
+	}
+  },
+  {
+	"type": "node",
+	"id": 9332143916,
+	"lat": 19.1856496,
+	"lon": 72.9738223,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 10244121897,
+	"lat": 19.2014128,
+	"lon": 72.8513066,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 10544255103,
+	"lat": 19.1490749,
+	"lon": 72.9427351,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri World Imagery (2024-09-08)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 12137586110,
+	"lat": 19.1495012,
+	"lon": 72.9431227,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri World Imagery (2024-09-08)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 12137586111,
+	"lat": 18.9522793,
+	"lon": 72.8383425,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri World Imagery (2024-08-26)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 12137586112,
+	"lat": 18.9514863,
+	"lon": 72.8383932,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri World Imagery (2024-08-26)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 12162843414,
+	"lat": 19.1458884,
+	"lon": 72.9402722,
+	"tags": {
+	  "railway": "switch",
+	  "source": "Esri World Imagery (2024-09-08)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 12177646406,
+	"lat": 18.9472792,
+	"lon": 72.8373883,
+	"tags": {
+	  "railway": "switch",
+	  "railway:switch": "default",
+	  "source": "Esri World imagery (2024-09-15)"
+	}
+  },
+  {
+	"type": "node",
+	"id": 12462851333,
+	"lat": 19.0624931,
+	"lon": 72.8390926,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 12462851337,
+	"lat": 19.0537739,
+	"lon": 72.8408347,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 12462851338,
+	"lat": 19.0616919,
+	"lon": 72.8390021,
+	"tags": {
+	  "railway": "switch"
+	}
+  },
+  {
+	"type": "node",
+	"id": 12462851339,
+	"lat": 19.0610823,
+	"lon": 72.8390591,
+	"tags": {
+	  "railway": "switch"
+	}
+  }
+]

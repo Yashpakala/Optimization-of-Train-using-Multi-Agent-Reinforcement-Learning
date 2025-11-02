@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://dqxdt1oug8euo"
+
+[deps]
+
+files=["res://training_metrics/block_success_rate.SuccessRate.translation"]
+
+source_file="res://training_metrics/block_success_rate.csv"
+dest_files=["res://training_metrics/block_success_rate.SuccessRate.translation"]
+
+[params]
+
+compress=true
+delimiter=0

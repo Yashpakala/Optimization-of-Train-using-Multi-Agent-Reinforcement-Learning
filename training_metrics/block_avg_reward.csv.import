@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bknvw4c6302s2"
+
+[deps]
+
+files=["res://training_metrics/block_avg_reward.AvgRewardInBlock.translation"]
+
+source_file="res://training_metrics/block_avg_reward.csv"
+dest_files=["res://training_metrics/block_avg_reward.AvgRewardInBlock.translation"]
+
+[params]
+
+compress=true
+delimiter=0

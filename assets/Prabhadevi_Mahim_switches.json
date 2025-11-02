@@ -1,0 +1,1046 @@
+[
+  {
+    "type": "node",
+    "id": 631525257,
+    "lat": 19.0188354,
+    "lon": 72.8437047,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525277,
+    "lat": 19.0212489,
+    "lon": 72.8451614,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525283,
+    "lat": 19.0222932,
+    "lon": 72.846828,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525288,
+    "lat": 19.0227254,
+    "lon": 72.8457947,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525297,
+    "lat": 19.0231797,
+    "lon": 72.8460774,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525312,
+    "lat": 19.0248798,
+    "lon": 72.8467162,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1365560253,
+    "lat": 19.0447193,
+    "lon": 72.8450908,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1365570243,
+    "lat": 19.0226039,
+    "lon": 72.8448728,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1365570260,
+    "lat": 19.0269002,
+    "lon": 72.8466634,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1365570264,
+    "lat": 19.0272972,
+    "lon": 72.8467698,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2163597910,
+    "lat": 19.0184436,
+    "lon": 72.8434161,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2294341492,
+    "lat": 19.0199788,
+    "lon": 72.8450565,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2294341496,
+    "lat": 19.0204384,
+    "lon": 72.8453291,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401135,
+    "lat": 19.0389469,
+    "lon": 72.8477401,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401136,
+    "lat": 19.0384429,
+    "lon": 72.8478667,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401139,
+    "lat": 19.0428798,
+    "lon": 72.8459901,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401141,
+    "lat": 19.0424568,
+    "lon": 72.8463643,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401178,
+    "lat": 19.0422185,
+    "lon": 72.8465674,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401179,
+    "lat": 19.0419267,
+    "lon": 72.8468404,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401197,
+    "lat": 19.0396713,
+    "lon": 72.8479102,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6175360970,
+    "lat": 19.0166965,
+    "lon": 72.8415361,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6175360976,
+    "lat": 19.0256403,
+    "lon": 72.8490663,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6175360979,
+    "lat": 19.0263678,
+    "lon": 72.8495184,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6175360980,
+    "lat": 19.024496,
+    "lon": 72.8481471,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6175360981,
+    "lat": 19.0249706,
+    "lon": 72.8484536,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7510472290,
+    "lat": 19.0436986,
+    "lon": 72.8456032,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7510472291,
+    "lat": 19.0441149,
+    "lon": 72.8453616,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7510472292,
+    "lat": 19.0447197,
+    "lon": 72.8451495,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999646,
+    "lat": 19.0248901,
+    "lon": 72.8484936,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999659,
+    "lat": 19.0152532,
+    "lon": 72.8413993,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999675,
+    "lat": 19.0231866,
+    "lon": 72.8474514,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999676,
+    "lat": 19.0228253,
+    "lon": 72.8471992,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999701,
+    "lat": 19.0225981,
+    "lon": 72.8470407,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999703,
+    "lat": 19.0247097,
+    "lon": 72.8484153,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8483314619,
+    "lat": 19.0277099,
+    "lon": 72.847655,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719673,
+    "lat": 19.0150922,
+    "lon": 72.8408414,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719676,
+    "lat": 19.0157502,
+    "lon": 72.841178,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719677,
+    "lat": 19.0154713,
+    "lon": 72.8410251,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719681,
+    "lat": 19.0164306,
+    "lon": 72.8414185,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719683,
+    "lat": 19.0159011,
+    "lon": 72.8412344,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719693,
+    "lat": 19.0155365,
+    "lon": 72.8409481,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9140461068,
+    "lat": 19.0197565,
+    "lon": 72.8446072,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9146898170,
+    "lat": 19.021957,
+    "lon": 72.8446416,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9146898171,
+    "lat": 19.0224078,
+    "lon": 72.8447919,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9146898172,
+    "lat": 19.0229629,
+    "lon": 72.8449596,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251681,
+    "lat": 19.0439928,
+    "lon": 72.8453103,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251682,
+    "lat": 19.0446823,
+    "lon": 72.8448978,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251683,
+    "lat": 19.0443335,
+    "lon": 72.8451083,
+    "tags": {
+      "fixme": "maybe simple railway_crossing (or 2 separate switches?)",
+      "railway": "switch",
+      "railway:switch": "double_slip",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251684,
+    "lat": 19.0440987,
+    "lon": 72.8453208,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251685,
+    "lat": 19.0444776,
+    "lon": 72.8450961,
+    "tags": {
+      "fixme": "maybe simple railway_crossing (or 2 separate switches?)",
+      "railway": "switch",
+      "railway:switch": "double_slip",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251686,
+    "lat": 19.0448187,
+    "lon": 72.8448897,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153374869,
+    "lat": 19.0287713,
+    "lon": 72.8472389,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153374870,
+    "lat": 19.0294234,
+    "lon": 72.8473935,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153374872,
+    "lat": 19.029446,
+    "lon": 72.8474003,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153374873,
+    "lat": 19.030078,
+    "lon": 72.8475346,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999659,
+    "lat": 19.0152532,
+    "lon": 72.8413993,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719673,
+    "lat": 19.0150922,
+    "lon": 72.8408414,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6175360970,
+    "lat": 19.0166965,
+    "lon": 72.8415361,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719676,
+    "lat": 19.0157502,
+    "lon": 72.841178,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719677,
+    "lat": 19.0154713,
+    "lon": 72.8410251,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719681,
+    "lat": 19.0164306,
+    "lon": 72.8414185,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719683,
+    "lat": 19.0159011,
+    "lon": 72.8412344,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9138719693,
+    "lat": 19.0155365,
+    "lon": 72.8409481,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525257,
+    "lat": 19.0188354,
+    "lon": 72.8437047,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525277,
+    "lat": 19.0212489,
+    "lon": 72.8451614,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2163597910,
+    "lat": 19.0184436,
+    "lon": 72.8434161,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2294341492,
+    "lat": 19.0199788,
+    "lon": 72.8450565,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 2294341496,
+    "lat": 19.0204384,
+    "lon": 72.8453291,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9140461068,
+    "lat": 19.0197565,
+    "lon": 72.8446072,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525283,
+    "lat": 19.0222932,
+    "lon": 72.846828,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525288,
+    "lat": 19.0227254,
+    "lon": 72.8457947,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525297,
+    "lat": 19.0231797,
+    "lon": 72.8460774,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 631525312,
+    "lat": 19.0248798,
+    "lon": 72.8467162,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1365570243,
+    "lat": 19.0226039,
+    "lon": 72.8448728,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1365570260,
+    "lat": 19.0269002,
+    "lon": 72.8466634,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1365570264,
+    "lat": 19.0272972,
+    "lon": 72.8467698,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6175360976,
+    "lat": 19.0256403,
+    "lon": 72.8490663,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6175360979,
+    "lat": 19.0263678,
+    "lon": 72.8495184,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6175360980,
+    "lat": 19.024496,
+    "lon": 72.8481471,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6175360981,
+    "lat": 19.0249706,
+    "lon": 72.8484536,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999646,
+    "lat": 19.0248901,
+    "lon": 72.8484936,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999675,
+    "lat": 19.0231866,
+    "lon": 72.8474514,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999676,
+    "lat": 19.0228253,
+    "lon": 72.8471992,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999701,
+    "lat": 19.0225981,
+    "lon": 72.8470407,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7554999703,
+    "lat": 19.0247097,
+    "lon": 72.8484153,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 8483314619,
+    "lat": 19.0277099,
+    "lon": 72.847655,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9146898170,
+    "lat": 19.021957,
+    "lon": 72.8446416,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9146898171,
+    "lat": 19.0224078,
+    "lon": 72.8447919,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9146898172,
+    "lat": 19.0229629,
+    "lon": 72.8449596,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153374869,
+    "lat": 19.0287713,
+    "lon": 72.8472389,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153374870,
+    "lat": 19.0294234,
+    "lon": 72.8473935,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153374872,
+    "lat": 19.029446,
+    "lon": 72.8474003,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153374873,
+    "lat": 19.030078,
+    "lon": 72.8475346,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401135,
+    "lat": 19.0389469,
+    "lon": 72.8477401,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401136,
+    "lat": 19.0384429,
+    "lon": 72.8478667,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401197,
+    "lat": 19.0396713,
+    "lon": 72.8479102,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 1365560253,
+    "lat": 19.0447193,
+    "lon": 72.8450908,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401139,
+    "lat": 19.0428798,
+    "lon": 72.8459901,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401141,
+    "lat": 19.0424568,
+    "lon": 72.8463643,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401178,
+    "lat": 19.0422185,
+    "lon": 72.8465674,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 6172401179,
+    "lat": 19.0419267,
+    "lon": 72.8468404,
+    "tags": {
+      "railway": "switch"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7510472290,
+    "lat": 19.0436986,
+    "lon": 72.8456032,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7510472291,
+    "lat": 19.0441149,
+    "lon": 72.8453616,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 7510472292,
+    "lat": 19.0447197,
+    "lon": 72.8451495,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251681,
+    "lat": 19.0439928,
+    "lon": 72.8453103,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251682,
+    "lat": 19.0446823,
+    "lon": 72.8448978,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251683,
+    "lat": 19.0443335,
+    "lon": 72.8451083,
+    "tags": {
+      "fixme": "maybe simple railway_crossing (or 2 separate switches?)",
+      "railway": "switch",
+      "railway:switch": "double_slip",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251684,
+    "lat": 19.0440987,
+    "lon": 72.8453208,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251685,
+    "lat": 19.0444776,
+    "lon": 72.8450961,
+    "tags": {
+      "fixme": "maybe simple railway_crossing (or 2 separate switches?)",
+      "railway": "switch",
+      "railway:switch": "double_slip",
+      "source": "Esri Word imagery"
+    }
+  },
+  {
+    "type": "node",
+    "id": 9153251686,
+    "lat": 19.0448187,
+    "lon": 72.8448897,
+    "tags": {
+      "railway": "switch",
+      "source": "Esri Word imagery"
+    }
+  }
+]

@@ -1,0 +1,21 @@
+[gd_scene load_steps=3 format=3 uid="uid://csa0024t50vw"]
+
+[ext_resource type="Script" path="res://RailwaySimulator.gd" id="1_kcnqt"]
+
+[sub_resource type="Curve2D" id="Curve2D_tylp3"]
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_kcnqt")
+
+[node name="Line2D" type="Line2D" parent="."]
+
+[node name="Path2D" type="Path2D" parent="."]
+curve = SubResource("Curve2D_tylp3")
+
+[node name="PathFollow2D" type="PathFollow2D" parent="Path2D"]
+
+[node name="TrainSprite2D" type="Sprite2D" parent="Path2D/PathFollow2D"]
+position = Vector2(-1.00001, -1.19209e-07)
+scale = Vector2(0.049, 0.1)
+
+[node name="Camera2D" type="Camera2D" parent="."]

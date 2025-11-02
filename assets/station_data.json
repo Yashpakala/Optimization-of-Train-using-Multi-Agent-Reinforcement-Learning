@@ -1,0 +1,62 @@
+[
+	{
+		"station_id": 1,
+		"name": "Mahalaxmi",
+		"coordinate": [18.9825203, 72.8242196]
+	},
+	{
+		"station_id": 2,
+		"name": "Lower Parel",
+		"coordinate": [18.9956800, 72.8302756]
+	},
+	{
+		"station_id": 3,
+		"name": "Prabhadevi",
+		"coordinate": [19.0074717, 72.8358965]
+	},
+	{
+		"station_id": 4,
+		"name": "Dadar",
+		"coordinate": [19.0189017, 72.8429524]
+	},
+	{
+		"station_id": 5,
+		"name": "Matunga Road",
+		"coordinate": [19.0278149, 72.8466813]
+	},
+	{
+		"station_id": 6,
+		"name": "Mahim Junction",
+		"coordinate": [19.0407051, 72.8466970]
+	},
+	{
+		"station_id": 7,
+		"name": "Bandra",
+		"coordinate": [19.0549792, 72.8402203]
+	},
+	{
+		"station_id": 8,
+		"name": "Khar Road",
+		"coordinate": [19.0682411, 72.8400412]
+	},
+	{
+		"station_id": 9,
+		"name": "Santa Cruz",
+		"coordinate": [19.0815223, 72.8417565]
+	},
+	{
+		"station_id": 10,
+		"name": "Vile Parle",
+		"coordinate": [19.0999098, 72.8440038]
+	},
+	{
+		"station_id": 11,
+		"name": "Andheri",
+		"coordinate": [19.1196976, 72.8464205]
+	},
+	{
+		"station_id": 12,
+		"name": "Jogeshwari (Western Line)",
+		"coordinate": [19.1361144, 72.8489360]
+	},
+]

@@ -1,0 +1,56 @@
+{
+	"station_Mahim_Junction;station_Mahim_Junction": {
+
+	},
+	"station_Mahim_Junction_Track_2;station_Mahim_Junction": {
+
+	},
+	"station_Mahim_Junction_Track_3;station_Mahim_Junction": {
+
+	},
+	"station_Mahim_Junction_Track_4;station_Mahim_Junction": {
+
+	},
+	"station_Prabhadevi_Track_1;station_Mahim_Junction": {
+		"switch_6172401135": 1.01660659278144
+	},
+	"station_Prabhadevi_Track_2;station_Mahim_Junction": {
+		"switch_6172401135": 0.893846439929437,
+		"switch_9138719693": 0.908068369651207
+	},
+	"switch_6172401135;station_Mahim_Junction": {
+		"station_Mahim_Junction": 0.899823035654572,
+		"station_Mahim_Junction_Track_2": -2.66068581,
+		"station_Mahim_Junction_Track_3": -2.904617229,
+		"station_Mahim_Junction_Track_4": -3.93328358479699,
+		"station_Prabhadevi_Track_1": -2.79011629999865,
+		"station_Prabhadevi_Track_2": -2.57591754353863,
+		"switch_6172401139": -2.2391264540759,
+		"switch_6172401178": -2.85106651222718,
+		"switch_6172401179": -3.16738363066286,
+		"switch_6172401197": -2.81670143675156,
+		"switch_9138719693": -3.30085436631081
+	},
+	"switch_6172401139;station_Mahim_Junction": {
+		"switch_6172401135": 0.729111943800713
+	},
+	"switch_6172401141;station_Mahim_Junction": {
+		"switch_6172401197": 0.488223608127248
+	},
+	"switch_6172401178;station_Mahim_Junction": {
+		"switch_6172401135": 0.913159241020018
+	},
+	"switch_6172401179;station_Mahim_Junction": {
+		"switch_6172401135": 0.770086582429279,
+		"switch_6172401197": 1.35068301092191
+	},
+	"switch_6172401197;station_Mahim_Junction": {
+		"switch_6172401135": 1.35982565544655,
+		"switch_6172401141": -1.34211121166736,
+		"switch_6172401179": -2.26232530229241
+	},
+	"switch_9138719693;station_Mahim_Junction": {
+		"station_Prabhadevi_Track_2": -2.76103515501222,
+		"switch_6172401135": 1.20948732955718
+	}
+}

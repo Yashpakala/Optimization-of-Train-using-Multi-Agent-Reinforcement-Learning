@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://cy2ow761wajn"
+
+[deps]
+
+files=["res://training_metrics/exploration_rate_log.ExplorationRate.translation"]
+
+source_file="res://training_metrics/exploration_rate_log.csv"
+dest_files=["res://training_metrics/exploration_rate_log.ExplorationRate.translation"]
+
+[params]
+
+compress=true
+delimiter=0

@@ -1,0 +1,17 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://csytmr5v7r1qs"
+
+[deps]
+
+files=["res://training_metrics/block_avg_successful_steps.AvgStepsForSuccessInBlock.translation"]
+
+source_file="res://training_metrics/block_avg_successful_steps.csv"
+dest_files=["res://training_metrics/block_avg_successful_steps.AvgStepsForSuccessInBlock.translation"]
+
+[params]
+
+compress=true
+delimiter=0
